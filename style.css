@@ -1,0 +1,58 @@
+
+
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    
+}
+
+
+.card main image {
+    width: 100%;  
+}
+
+.card_content {
+    text-align: center;
+
+}
+
+ body{
+    background: #dcf3e2;
+ }
+ .card_name {
+    text-align: center;
+    color: #003615;
+    font-size: 40px;
+
+ }
+
+ .card_score_image {
+    width: 30px;
+ }
+
+ .card_score_number {
+    font-size: 40px;
+ }
+ 
+ .card_score {
+    text-align: center;
+ }
+
+ .card_score_price {
+    font-size: 25px;
+    font-weight: bold;
+    
+    
+ }
+ 
+ .card_button {
+    width: 100%;
+    height: 40px;
+    margin: 0 auto;
+    background: #003615;
+    color: #dcf3e2;
+    font-size: 18px;
+    border-radius: 12px;
+    margin: 12px;
+ }
